@@ -1,4 +1,8 @@
-Demo video: [docs/hotel-demo.mp4](docs/hotel-demo.mp4)
+## ▶ Watch the demo
+
+Watch below. To download the file, open [docs/hotel-demo.mp4](docs/hotel-demo.mp4) and press View raw.
+
+https://github.com/user-attachments/assets/93d7d37b-1c8f-4ea1-b4cb-93fb251efcb0
 
 # FYP1 · 酒店改善助手
 
